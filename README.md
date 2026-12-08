@@ -7,6 +7,8 @@ slots, book, cancel, and hand the call to a person (`list_available_slots`,
 `book_appointment`, `cancel_appointment`, `transfer_to_human`). The schedule is demo data
 held in memory. **This is an onboarding example, not production software.**
 
+**How it was built:** Claude Code wrote it in one run of [devin-dispatch](https://github.com/Shubham0523/devin-dispatch) (about $1 API-equivalent, 6 minutes). I reviewed the code, re-ran the tests and checked a fresh install. The review notes are in [devin-dispatch/pilot/fde-livekit-demo-claude-code](https://github.com/Shubham0523/devin-dispatch/blob/main/pilot/fde-livekit-demo-claude-code/REVIEW.md).
+
 ## Run it
 
 Python 3.12 is what was tested.
