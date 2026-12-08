@@ -55,6 +55,7 @@ Verified offline against livekit-agents 1.9.1:
 - Behaviour tests run a real `AgentSession` with `run()`/`expect` and a **scripted** LLM:
   greeting text, tool registration and execution, and the confirmation gate.
 - `python -c "import agent"` works without keys.
+- A fresh `pip install -r requirements.txt` on Python 3.12, followed by the 19 tests (checked in review).
 
 One manual run of `python agent.py console --text` with dummy keys (this one did reach
 ElevenLabs, which rejected the key): the worker and job started, and the ElevenLabs error
@@ -72,7 +73,6 @@ log showed its `lk.pii.data` field redacted.
 - `python agent.py dev` against a LiveKit server.
 - Log redaction across all plugin and SDK logs during a real call. The console UI itself
   still shows the conversation on screen.
-- A fresh `pip install -r requirements.txt` (tests ran in an existing environment).
 
 ## Known limits
 
